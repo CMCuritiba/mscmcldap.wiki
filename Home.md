@@ -15,6 +15,9 @@ Retorna todos os servidores cadastrados no setor (set_id) passado como parâmetr
 ## /pessoa/<pes_matricula>/
 Retorna o servidor com a matricula (pes_matricula) passada como parâmetro.
 
+## /setor/<pes_matricula>/
+Retorna o setor do servidor através da matricula (pes_matricula) passada como parâmetro.
+
 
 # Formato JSON
 
