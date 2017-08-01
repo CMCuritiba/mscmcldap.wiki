@@ -3,19 +3,19 @@ Retorna informação no formato JSON, que pode ser consumido por qualquer aplica
 
 # Serviços disponívels
 
-## /setores/
+## /api/setores/
 Retorna todos os setores ativos cadastrados.
 
-## /pessoas/
+## /api/pessoas/
 Retorna todos os servidores cadastrados.
 
-## /pessoas_setor/<set_id>/
+## /api/pessoas_setor/<set_id>/
 Retorna todos os servidores cadastrados no setor (set_id) passado como parâmetro.
 
-## /pessoa/<pes_matricula>/
+## /api/pessoa/<pes_matricula>/
 Retorna o servidor com a matricula (pes_matricula) passada como parâmetro.
 
-## /setor/<pes_matricula>/
+## /api/setor/<pes_matricula>/
 Retorna o setor do servidor através da matricula (pes_matricula) passada como parâmetro.
 
 
