@@ -21,7 +21,7 @@ Retorna o setor do servidor através da matricula (pes_matricula) passada como p
 ## /api/funcionarios/
 Retorna lista de todos os funcionários da CMC.
 
-## /api/funcionario/<pessoa>/
+## /api/funcionario/<_pessoa>/
 Retorna o funcionário através do ID Elotech (pessoa)
 
 
