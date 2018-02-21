@@ -18,6 +18,12 @@ Retorna o servidor com a matricula (pes_matricula) passada como parâmetro.
 ## /api/setor/<pes_matricula>/
 Retorna o setor do servidor através da matricula (pes_matricula) passada como parâmetro.
 
+## /api/funcionarios/
+Retorna lista de todos os funcionários da CMC.
+
+## /api/funcionario/<pessoa>/
+Retorna o funcionário através do ID Elotech (pessoa)
+
 
 # Formato JSON
 
@@ -36,5 +42,12 @@ Retorna o setor do servidor através da matricula (pes_matricula) passada como p
 * pes_nome : Nome do servidor
 * set_id : Setor que o servidor está lotado
 
+## Funcionario
+* matricula : Matrícula do servidor
+* pessoa : ID Elotech do servidor
+* pes_nome : Nome do servidor
+* funcao : Caso o servidor tenha algum cargo de chefia, volta o ID do mesmo
+* set_id : ID do setor que o servidor está alocado
+* ind_estagiario : Retorna o tipo do servidor (estagiário, efetivo, etc)
 
 
