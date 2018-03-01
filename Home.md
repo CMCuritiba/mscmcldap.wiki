@@ -9,20 +9,23 @@ Retorna todos os setores ativos cadastrados.
 ## /api/pessoas/
 Retorna todos os servidores cadastrados.
 
-## /api/pessoas_setor/<set_id>/
+## /api/pessoas_setor/[set_id]/
 Retorna todos os servidores cadastrados no setor (set_id) passado como parâmetro.
 
-## /api/pessoa/<pes_matricula>/
+## /api/pessoa/[pes_matricula]/
 Retorna o servidor com a matricula (pes_matricula) passada como parâmetro.
 
-## /api/setor/<pes_matricula>/
+## /api/setor/[pes_matricula]/
 Retorna o setor do servidor através da matricula (pes_matricula) passada como parâmetro.
 
 ## /api/funcionarios/
 Retorna lista de todos os funcionários da CMC.
 
-## /api/funcionario/<_pessoa>/
+## /api/funcionario/[pessoa]/
 Retorna o funcionário através do ID Elotech (pessoa)
+
+## /api/funcionario_matricula/[matricula]/
+Retorna o funcionário através da matricula
 
 
 # Formato JSON
