@@ -27,6 +27,15 @@ Retorna o funcionário através do ID Elotech (pessoa)
 ## /api/funcionario_matricula/[matricula]/
 Retorna o funcionário através da matricula
 
+## /api/spl/vereadores/
+Retorna todos os vereadores
+
+## /api/spl/vereador_matricula/[matricula]/
+Retorna o vereador associado à matricula informada
+
+## /api/spl/cargos_mesa/
+Retorna todos os vereadores da mesa e seus respectivos cargos
+
 
 # Formato JSON
 
@@ -53,4 +62,28 @@ Retorna o funcionário através da matricula
 * set_id : ID do setor que o servidor está alocado
 * ind_estagiario : Retorna o tipo do servidor (estagiário, efetivo, etc)
 
+## Vereador
+* ver_id : identificador unívoco de registro do vereador
+* matricula : Matrícula do vereador
+* ver_sexo : 
+* ut_id : Unidade de tramitação referente ao gabinete do vereador
+* ini_nome : Nome político do vereador
+* ini_ativa : Status de vereador
+* ver_nome_completo : Nome completo
+* ini_codigo_prefeitura : Código na prefeitura
+* ver_site : URL site do vereador
+* ver_biografia : Texto bibliografia
+* ver_redes_sociais : Redes sociais
+* ver_fone_principal : Telefone principal (Gabinete)
+* ver_fones : Telefones de contato
+* ver_legislaturas : Legislaturas
+* ver_localizacao : Localização física dentro da CMC
+* ver_partido : Partido vereador
+* arq_id : Arquivo foto
+* arq_id_biografia : Arquivo bibliografia
 
+## Cargos da Mesa
+* matricula : Matrícula do vereador
+* ini_nome : Nome político do vereador
+* crg_nome : Nome do cargo do vereador na Mesa Executiva
+* crg_ordem : Ordem do cargo na hierarquia da Mesa Executiva
